@@ -1,0 +1,5 @@
+{
+  "name": "THANIVITA HMS",
+  "description": "A comprehensive Hospital Management System with modules for Patient Registration, Vitals Monitoring, Lab Testing, Medication, and Billing with AI-powered clinical insights.",
+  "requestFramePermissions": []
+}
